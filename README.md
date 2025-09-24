@@ -23,17 +23,18 @@
     - The purpose of SnapNotes is to improve the academic note-taking process by creating a smart, organized, and collaborative web app that supports students in managing, refining, and sharing their class notes effectively.
 
 - Why did we undertake this project?
-    - This project was developed as part of our Software Engineering course at Texas State University. Our goal was not only to fulfill the assignment requirements but also to create a practical solution for a real problem faced by students like ourselves. By working on SnapNotes, our team aimed to gain hands-on experience in collaborative software development while building a tool that could genuinely make students’ lives easier by keeping their notes organized and readily accessible at all times.
+    - This project was developed as part of our Software Engineering course at Texas State University. Our goal was not only to fulfill the assignment requirements but also to create a practical solution for a real problem faced by students like ourselves. By working on SnapNotes, our team aimed to gain hands-on experience in collaborative software development while building a tool that could genuinely make studentsï¿½ lives easier by keeping their notes organized and readily accessible at all times.
 
 ### Technology Stack ###
 - Version Control - Bitbucket and GitKraken
 - Development Environment/IDE - VSCode
-- Programming Language - C#
+- Programming Language - C# - version: 12
+- Using .NET 9.0.305
 - AI API(s)
     - Open AI
 - Frontend - React / JavaScript (UI/UX)
     - Node.js from Node.js.org
-- Database - NoSQL
+- Database - mySQL
 
 ### Features ###
 - Class Folders
