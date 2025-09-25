@@ -4,3 +4,70 @@
 {\*\expandedcolortbl;;}
 \margl1440\margr1440\vieww11520\viewh8400\viewkind0
 }
+
+
+## Important Notes
+- C# is a case sensitive method
+- Curly braces are absolutely necessary 
+- When using a class defined in an imported namespace, the namespace being used will become bold
+
+## Starting Up A Project
+1) File -> New -> Project
+2) Select "Templates" and choose the type of application to work on (Console Applications and Web Application)
+3) Name the project
+4) Specify the location in your machine
+##### Producing Code
+
+- CTRL + F5 Runs the code
+
+
+## Notation 
+- Local Variables will use camel case
+- Constants will use pascal case
+```
+Camel Case = firstName;
+Pascal Case = FirstName; 
+```
+## Solution Explorer
+1)  View -> Solution Explorer (If solution explorer isn't open)
+2) Reference is a default folder for assemblies C# or Visual Studio thinks you will end up using
+3) App.config is an XML where configurations for the application are stored. For instance you can potentially put connection strings for a database. 
+
+## Importing
+- Since namespaces are containers for related classes, if we needed to access a class outside of the namespace we're working in we would need to import them. 
+* ##### Syntax for importing
+```
+using System;
+using System.Collections.Generic; // Used for list and collections
+using System.Linq; // Used when handling data
+using System.Text; // Used for text and coding
+using System.Threading.Task; // Used for multi-threaded applications
+```
+## Namespaces
+* Used to organize related classes
+		- Databases
+		- UI/Graphics
+		- Security 
+* By default, whatever you choose to name your project C# will automatically assign a namespace with the name you gave your project.
+* When we need to access classes from a different namespace, we must import them.
+## Assembly (DLL or EXE)
+- File on the disk that can exist as a DLL or EXE
+		- Dynamically Linked Library (DLL)
+		- Executable 
+
+## Solution Name
+- Can contain 1 or more projects. When an application grows, you add more projects that are responsible for something unique. 
+
+## Classes
+- Every VSCode project you make has a default class named "Program" and contained within this class is the function ``` static void Main(String[], args)``` 
+
+## Primitive Data Types
+##### Variables
+
+##### Constants
+```
+const float pi = 3.14f; // Example
+```
+##### Identifiers
+- Cannot start with a number
+- Cannot include whitespace
