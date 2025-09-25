@@ -1,0 +1,33 @@
+@using SnapNotes_the_Project.Models
+@model List<SearchResult>
+@{
+    Layout = "_Layout";
+}
+
+@{
+    ViewData["Title"] = "Search Results";
+}
+
+<h2>Search Results</h2>
+
+<form method="get" asp-action="Search">
+    <input type="text" name="query" value="@Context.Request.Query["query"]" placeholder="Search notes or summaries..." />
+    <button type="submit">Search</button>
+</form>
+
+@if (!Model.Any())
+{
+    <p>No results found.</p>
+}
+else
+{
+    <ul>
+        @foreach (var result in Model)
+        {
+            <li>
+                <strong>@result.Title</strong> (Class: @result.ClassName, Type: @result.ContentType) <br />
+                @result.Snippet
+            </li>
+        }
+    </ul>
+}
