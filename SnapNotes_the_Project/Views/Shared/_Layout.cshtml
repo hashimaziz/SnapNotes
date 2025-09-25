@@ -27,6 +27,14 @@
                             <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
                         </li>
                     </ul>
+
+                    <!-- START: Search Bar -->
+                    <form class="d-flex" method="get" asp-controller="Home" asp-action="Search">
+                        <input class="form-control me-2" type="search" name="query" placeholder="Search across all classes..." value="@Context.Request.Query["query"]" />
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                    <!-- END: Search Bar -->
+
                 </div>
             </div>
         </nav>
