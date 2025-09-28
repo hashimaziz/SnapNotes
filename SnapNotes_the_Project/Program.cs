@@ -1,7 +1,10 @@
+using SnapNotes_the_Project.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+builder.Services.AddSingleton<NoteService>();
 
 var app = builder.Build();
 
