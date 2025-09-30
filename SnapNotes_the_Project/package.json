@@ -1,0 +1,16 @@
+{
+  "name": "snapnotes_the_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "tailwind.config.js",
+  "scripts": {
+    "build-css": "tailwindcss -i ./wwwroot/css/tailwind.css -o ./wwwroot/css/tailwind-output.css --watch",
+    "build-css-prod": "tailwindcss -i ./wwwroot/css/tailwind.css -o ./wwwroot/css/tailwind-output.css --minify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
