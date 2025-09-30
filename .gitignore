@@ -1,5 +1,5 @@
-# Generated files
-wwwroot/css/tailwind-output.css
+# Any generated CSS files
+*-output.css
 
 ############################
 # Build Artifacts
