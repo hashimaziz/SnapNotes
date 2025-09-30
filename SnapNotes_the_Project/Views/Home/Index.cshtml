@@ -1,8 +1,35 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "SnapNotes - Upload Notes";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <div class="text-center mb-8">
+        <h1 class="text-4xl font-bold text-gray-900 mb-4">SnapNotes</h1>
+        <p class="text-xl text-gray-600">Upload and organize your class notes with AI-powered features</p>
+    </div>
+    
+    <div class="flex justify-center">
+        <div class="w-full max-w-2xl">
+            <div id="file-upload-root"></div>
+        </div>
+    </div>
 </div>
+
+@section Scripts {
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@@babel/standalone/babel.min.js"></script>
+    <link rel="stylesheet" href="~/css/upload.css" asp-append-version="true" />
+    <script type="text/babel" src="~/js/components/FileUpload.jsx"></script>
+    <script type="text/babel">
+        // Wait for the component to load
+        setTimeout(() => {
+            if (window.FileUpload) {
+                const root = ReactDOM.createRoot(document.getElementById('file-upload-root'));
+                root.render(React.createElement(window.FileUpload));
+            } else {
+                console.error('FileUpload component not found');
+            }
+        }, 100);
+    </script>
+}
